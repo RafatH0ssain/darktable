@@ -1326,6 +1326,11 @@ changes (where available).
   to narrow down the collection was not handled correctly when returning
   from darkroom.
 
+- Fixed export embedding the source file's XMP (including GPS data in
+  vendor namespaces such as DJI's) when Exif data export is disabled,
+  and its IPTC plus the rating and original file name from the
+  sidecar when metadata export is disabled.
+
 ## Lua
 
 ### API Version
